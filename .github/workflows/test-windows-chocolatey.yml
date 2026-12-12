@@ -16,8 +16,8 @@ jobs:
     strategy:
       matrix:
         include:
-          - runner: windows-2025
-            ruby-version: '3.1'
+          # No Ruby 3.1 leg: parsanol, which lutaml 0.12 depends on, needs
+          # Ruby >= 3.2, so the bundle cannot install there.
           - runner: windows-2025
             ruby-version: '3.4'
           - runner: windows-2025
