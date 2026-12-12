@@ -18,8 +18,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
+        # macos-15-intel is out for the same reason as the Homebrew matrix:
+        # the runner stalls before any test runs.
         runner:
-          - macos-15-intel
           - macos-15
           - macos-26
         macports-version: ['2.12.0']
